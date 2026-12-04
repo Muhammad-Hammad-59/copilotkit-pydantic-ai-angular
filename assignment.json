@@ -1,0 +1,436 @@
+{
+ "framework": "Pydantic AI",
+ "ui": "angular",
+ "repo": "copilotkit-pydantic-ai-angular",
+ "docBase": "https://docs.copilotkit.ai/angular/pydantic-ai/",
+ "versions": {
+  "@copilotkit/angular": "0.6.0",
+  "@copilotkit/runtime": "1.90.2",
+  "@copilotkit/core": "1.90.2",
+  "@ag-ui/client": "1.0.5",
+  "@angular/core": "22.3.0"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 11 Pro",
+  "packageManager": "npm 11 (Node 26.7.0)"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Angular",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-01-Quickstart",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-02-PrebuiltComponents",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "multimodal-attachments",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-03-MultimodalAttachments",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "label": "Voice",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "voice",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-04-Voice",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "clf-css",
+   "label": "CSS Customization",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/css",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-05-ClfCss",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "clf-slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-06-ClfSlots",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "clf-headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    6
+   ],
+   "links": [],
+   "notes": [
+    "Issue: the page's headless chat does not compile with ng serve on the doc's own install (TS2739 at copilotKit.core.runAgent({ agent }): @copilotkit/angular 0.6.0 pins @ag-ui/client 1.0.2, @copilotkit/core 1.91.0 uses 1.0.5). The team status doc has it ✅; changed with the owner's go-ahead."
+   ]
+  },
+  {
+   "id": "threads-drawer",
+   "label": "Threads Drawer",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-08-ThreadsDrawer",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Threads",
+   "child": true,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-09-HeadlessThreads",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-10-FrontendTools",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "gen-ui-tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-11-GenUiToolBased",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "gen-ui-tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-12-GenUiToolRendering",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "a2ui",
+   "label": "A2UI",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/a2ui",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "links": [],
+   "notes": [
+    "Not covered by the team status doc: not tested."
+   ]
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "links": [],
+   "notes": [
+    "Not covered by the team status doc: not tested."
+   ]
+  },
+  {
+   "id": "open-generative-ui",
+   "label": "Open Generative UI",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": true,
+   "docPath": "generative-ui/open-generative-ui",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "links": [],
+   "notes": [
+    "Not covered by the team status doc: not tested."
+   ]
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "links": [],
+   "notes": [
+    "Issue: the page's shared state does not work as documented (team status doc: not working)."
+   ]
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    4
+   ],
+   "links": [],
+   "notes": [
+    "Issue: the agent does not use the read-only context as documented (team status doc: not working)."
+   ]
+  },
+  {
+   "id": "human-in-the-loop",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-18-HitlOverview",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    1
+   ],
+   "links": [],
+   "notes": [
+    "Issue: no Pydantic AI backend code or setup instructions are provided for the interrupt (team status doc)."
+   ]
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    2
+   ],
+   "links": [],
+   "notes": [
+    "Issue: no Pydantic AI backend code or setup instructions are provided for the interrupt (team status doc)."
+   ]
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Interactivity",
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-21-WebMcp",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "multi-agent-flows",
+   "label": "Multi-Agent Flows",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": true,
+   "docPath": "multi-agent-flows",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "links": [
+    {
+     "clip": "PYD-angular-22-MultiAgentFlows",
+     "loom": null
+    }
+   ]
+  },
+  {
+   "id": "multi-agent-subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "findings": [
+    5
+   ],
+   "links": [],
+   "notes": [
+    "Issue: implemented as documented, but the delegation log stays empty because sub-agent state changes are not emitted as AG-UI events by pydantic-ai (team status doc)."
+   ]
+  },
+  {
+   "id": "auth",
+   "label": "Authentication",
+   "kind": "guide",
+   "group": null,
+   "child": false,
+   "docPath": "auth",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+   "links": [],
+   "notes": [
+    "Backend section of the docs sidebar: not tested."
+   ]
+  },
+  {
+   "id": "inspector",
+   "label": "Inspector",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": true,
+   "docPath": "inspector",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)",
+   "links": [],
+   "notes": [
+    "Backend section of the docs sidebar: not tested."
+   ]
+  }
+ ]
+}

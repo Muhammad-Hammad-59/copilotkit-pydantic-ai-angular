@@ -1,0 +1,12 @@
+[project]
+name = "my-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+# Doc (Pydantic AI quickstart): uv add 'pydantic-ai-slim[ag-ui,openai]>=2,<3' 'starlette>=0.46.2' uvicorn
+dependencies = [
+    "pydantic-ai-slim[ag-ui,openai]>=2,<3",
+    "starlette>=0.46.2",
+    "uvicorn",
+    # ADDED: server.py loads backend/.env; no page installs it.
+    "python-dotenv",
+]
