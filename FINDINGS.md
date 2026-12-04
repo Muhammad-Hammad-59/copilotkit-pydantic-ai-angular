@@ -43,6 +43,7 @@ Stack: `@copilotkit/angular`, `@copilotkit/runtime`, `@copilotkit/core`, `@ag-ui
 ## Minor notes
 
 - Quickstart: the Angular page gives no Pydantic AI agent code; its backend step defers to the Copilot Runtime guide, which shows only a Next.js route and `BuiltInAgent`. The harness uses the Pydantic AI quickstart's `main.py` (`backend/main.py`) and a Node runtime (`frontend/server.ts`).
+- Tool Call Rendering: the weather tool fetches `/api/weather`, which the page leaves to the reader; without it the card's result is the app's `index.html` (CI take 2026-12-04).
 - Multi-Agent Flows: the only snippet is React (`<CopilotKit agent="…">`); the Angular way is only the last sentence ("give each chat component … its own `agentId`").
 - WebMCP: "Keep one tool private" shows a React `DeleteOrder.tsx` (`useFrontendTool`) on the Angular page; `searchOrders` is never defined.
 - Sub-agents: the Angular snippet is a class fragment (`readDelegations`, `subAgentRendererConfig` never defined).
