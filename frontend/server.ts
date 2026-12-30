@@ -16,7 +16,7 @@ import { authApp } from "./auth-runtime"; // CHANGED: Authentication guide hook,
 import { createTranscriptionService } from "./lib/transcription-service"; // CHANGED: doc path src/lib/transcription-service.ts (generic /voice page); kept outside the Angular src tree
 
 const agentUrl =
-  process.env["AGENT_URL"] ?? "http://localhost:8711/default"; // CHANGED: Pydantic AI agent server, port 8711 (doc: 8000)
+  process.env["AGENT_URL"] ?? "http://localhost:8711/default/"; // CHANGED: Pydantic AI agent server, port 8711 (doc: 8000)
 
 // quickstart : copilot runtime start
 const runtime = new CopilotRuntime({
@@ -29,7 +29,7 @@ const runtime = new CopilotRuntime({
     // page gives an agent that interrupts, so it gets the quickstart agent (FINDINGS.md).
     ticketing: new HttpAgent({ url: agentUrl }),
     // CHANGED: Sub-agents page agent (backend/src/agents/subagents.py, mounted at /subagents).
-    subagents: new HttpAgent({ url: "http://localhost:8711/subagents" }),
+    subagents: new HttpAgent({ url: "http://localhost:8711/subagents/" }),
   },
   // a2ui : enable a2ui middleware start
   a2ui: {},

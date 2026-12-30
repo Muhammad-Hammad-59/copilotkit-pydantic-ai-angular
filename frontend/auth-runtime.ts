@@ -10,7 +10,7 @@ import { CopilotRuntime } from "@copilotkit/runtime/v2"; // HARNESS
 import { HttpAgent } from "@ag-ui/client"; // HARNESS
 import { createCopilotNodeListener } from "@copilotkit/runtime/v2/node";
 
-const agentUrl = process.env["AGENT_URL"] ?? "http://localhost:8711/default"; // HARNESS: Pydantic AI agent server
+const agentUrl = process.env["AGENT_URL"] ?? "http://localhost:8711/default/"; // HARNESS: Pydantic AI agent server
 const runtime = new CopilotRuntime({ agents: { default: new HttpAgent({ url: agentUrl }) } }); // HARNESS
 // HARNESS: the page never defines verifySession; accept the Showcase's demo token only.
 const verifySession = async (token: string) => (token === "demo-token-123" ? { userId: "demo" } : null);
