@@ -1,4 +1,4 @@
-# CHANGED: one process for every agent the harness needs, on port 8441 (docs: 8000, never used here).
+# CHANGED: one process for every agent the harness needs, on port 8711 (docs: 8000, never used here).
 # Each agent keeps the quickstart's own Starlette app, mounted on its own path; one broken page module
 # cannot take the others down (harness_serve.group_app). GET /health for start-all.sh and CI.
 #   /default    main.py (Pydantic AI quickstart agent): quickstart and every guide page
@@ -22,4 +22,4 @@ app = group_app(
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", "8441")))
+    uvicorn.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", "8711")))

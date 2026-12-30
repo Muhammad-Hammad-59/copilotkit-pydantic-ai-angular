@@ -4,7 +4,7 @@
  * Shape: the Node listener from @copilotkit/runtime/v2/node (standalone Angular quickstart), with an
  * HttpAgent pointed at the Pydantic AI agent server in ../backend (server.py mounts each agent at
  * /<name>; the Pydantic AI quickstart registers `new HttpAgent({ url: "http://localhost:8000/" })`).
- * Ports: runtime 8440 (doc: 8200), agent 8441 (doc: 8000). Override with PORT / AGENT_URL.
+ * Ports: runtime 8710 (doc: 8200), agent 8711 (doc: 8000). Override with PORT / AGENT_URL.
  * `support` resolves to the same agent so doc snippets with agentId="support" run verbatim.
  */
 // quickstart : copilot runtime
@@ -16,7 +16,7 @@ import { authApp } from "./auth-runtime"; // CHANGED: Authentication guide hook,
 import { createTranscriptionService } from "./lib/transcription-service"; // CHANGED: doc path src/lib/transcription-service.ts (generic /voice page); kept outside the Angular src tree
 
 const agentUrl =
-  process.env["AGENT_URL"] ?? "http://localhost:8441/default"; // CHANGED: Pydantic AI agent server, port 8441 (doc: 8000)
+  process.env["AGENT_URL"] ?? "http://localhost:8711/default"; // CHANGED: Pydantic AI agent server, port 8711 (doc: 8000)
 
 // quickstart : copilot runtime start
 const runtime = new CopilotRuntime({
@@ -29,7 +29,7 @@ const runtime = new CopilotRuntime({
     // page gives an agent that interrupts, so it gets the quickstart agent (FINDINGS.md).
     ticketing: new HttpAgent({ url: agentUrl }),
     // CHANGED: Sub-agents page agent (backend/src/agents/subagents.py, mounted at /subagents).
-    subagents: new HttpAgent({ url: "http://localhost:8441/subagents" }),
+    subagents: new HttpAgent({ url: "http://localhost:8711/subagents" }),
   },
   // a2ui : enable a2ui middleware start
   a2ui: {},
@@ -37,7 +37,7 @@ const runtime = new CopilotRuntime({
 });
 // quickstart : copilot runtime end
 
-const port = Number(process.env["PORT"] ?? 8440); // CHANGED: runtime port 8440 (doc uses 8200; harness port)
+const port = Number(process.env["PORT"] ?? 8710); // CHANGED: runtime port 8710 (doc uses 8200; harness port)
 
 // quickstart : create copilot node listener start
 const copilotListener = createCopilotNodeListener({

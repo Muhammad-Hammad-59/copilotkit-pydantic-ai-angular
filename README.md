@@ -5,8 +5,8 @@ QA harness for https://docs.copilotkit.ai/angular/pydantic-ai. Every reachable d
 ## Layout
 
 ```
-backend/            Pydantic AI agents over AG-UI (Starlette, 8441): server.py mounts main.py (quickstart agent) and src/agents/subagents.py
-frontend/           Angular 22 app (ng serve, 4340), one route per doc page; Copilot Runtime frontend/server.ts (8440)
+backend/            Pydantic AI agents over AG-UI (Starlette, 8711): server.py mounts main.py (quickstart agent) and src/agents/subagents.py
+frontend/           Angular 22 app (ng serve, 4340), one route per doc page; Copilot Runtime frontend/server.ts (8710)
 frontend/doc-verbatim/  doc snippets kept as published that don't compile, outside src/ so the other pages build
 frontend-headless/  the Headless UI page alone (ng serve, 4341), so a compile break there cannot stop the other pages
 autorecorder/       clip recorder (config/pages.config.ts, actions/); films only ✅ pages

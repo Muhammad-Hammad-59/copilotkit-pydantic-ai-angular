@@ -1,6 +1,6 @@
 # Backend: Pydantic AI over AG-UI
 
-The harness's agent server: `server.py` mounts each agent's Starlette app on its own path, on port 8441 (the docs use 8000).
+The harness's agent server: `server.py` mounts each agent's Starlette app on its own path, on port 8711 (the docs use 8000).
 
 | File | What |
 |---|---|

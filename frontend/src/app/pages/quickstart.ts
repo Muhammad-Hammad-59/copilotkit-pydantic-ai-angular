@@ -48,7 +48,7 @@ import { Callout, Panel, SourceCode, TryIt } from '../components/ui';
       </ui-panel>
 
       <ui-callout title="Verify the runtime before blaming the frontend">
-        <code>http://localhost:8440/api/copilotkit/info</code> should list the
+        <code>http://localhost:8710/api/copilotkit/info</code> should list the
         registered agents. The Introduction route probes exactly that.
       </ui-callout>
     </div>

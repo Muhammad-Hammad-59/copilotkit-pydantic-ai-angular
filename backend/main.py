@@ -20,4 +20,4 @@ app = Starlette(routes=[Route("/", run_agent, methods=["POST"])])
 if __name__ == "__main__":
     import uvicorn
 
-    uvicorn.run("main:app", host="0.0.0.0", port=8441, reload=True)  # CHANGED: port 8441 (doc 8000; never 8000). The harness serves this app from server.py
+    uvicorn.run("main:app", host="0.0.0.0", port=8711, reload=True)  # CHANGED: port 8711 (doc 8000; never 8000). The harness serves this app from server.py

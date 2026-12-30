@@ -21,10 +21,10 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 - Ports (never 3000 / 8000):
   - **4340**: frontend (ng serve; doc: 4200)
   - **4341**: ng serve for frontend-headless/ (Headless UI page only)
-  - **8440**: Copilot Runtime (frontend/server.ts; doc: 8200), /threads mount
-  - **8441**: Pydantic AI agent server (backend/server.py; doc: 8000): /default (quickstart main.py), /subagents
+  - **8710**: Copilot Runtime (frontend/server.ts; doc: 8200), /threads mount
+  - **8711**: Pydantic AI agent server (backend/server.py; doc: 8000): /default (quickstart main.py), /subagents
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
-- Angular has no server route, so the Copilot Runtime is its own Node process (`frontend/server.ts`, 8440); the browser posts to it across origins.
+- Angular has no server route, so the Copilot Runtime is its own Node process (`frontend/server.ts`, 8710); the browser posts to it across origins.
 - Each doc page is a route in `frontend/` with a chrome-free `<route>/demo`; doc snippets that don't compile are kept verbatim in `frontend/doc-verbatim/`.
 - Page statuses come from the team status doc (2-shared/team-doc), not probes.
 - Env files: `backend/.env` (`OPENAI_API_KEY`), `frontend/.env.intelligence` (`CPK_INTELLIGENCE_API_KEY`, Threads pages).

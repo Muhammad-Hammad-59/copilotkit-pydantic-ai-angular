@@ -1,7 +1,7 @@
 # Frontend
 
 The Angular 22 app (`ng serve`, port 4340) with one route per doc page and a chrome-free `<route>/demo` for each,
-plus the Copilot Runtime it talks to (`server.ts`, port 8440; the Angular quickstart shows no runtime server, so it
+plus the Copilot Runtime it talks to (`server.ts`, port 8710; the Angular quickstart shows no runtime server, so it
 is marked HARNESS). `auth-runtime.ts` is the Authentication page's runtime. `doc-verbatim/` holds doc snippets kept
 as published that do not compile, outside `src/` so the other pages still build.
 
@@ -9,10 +9,10 @@ as published that do not compile, outside `src/` so the other pages still build.
 
 ```bash
 npm install
-npm run dev        # runtime (8440) + ng serve (4340), via concurrently
+npm run dev        # runtime (8710) + ng serve (4340), via concurrently
 ```
 
-Or separately: `npm run runtime` and `npm start`. The agent server (`../backend`, port 8441) must be up too;
+Or separately: `npm run runtime` and `npm start`. The agent server (`../backend`, port 8711) must be up too;
 `bash ../start-all.sh` starts everything.
 
 ## Generated files
